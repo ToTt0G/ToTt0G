@@ -1,0 +1,43 @@
+name: knock
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+concurrency: knock
+
+jobs:
+  blink:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'knock') ||
+      startsWith(github.event.issue.title, 'Knock') ||
+      startsWith(github.event.issue.title, 'knock')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Blink
+        env:
+          HA_KNOCK_WEBHOOK: ${{ secrets.HA_KNOCK_WEBHOOK }}
+          WHO: ${{ github.event.issue.user.login }}
+        run: |
+          if [ -n "$HA_KNOCK_WEBHOOK" ]; then
+            curl -fsS -m 10 -X POST "$HA_KNOCK_WEBHOOK" \
+              -H 'Content-Type: application/json' \
+              -d "$(jq -nc --arg who "$WHO" '{who: $who}')"
+            echo "BLINKED=true" >> "$GITHUB_ENV"
+          else
+            echo "BLINKED=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          if [ "$BLINKED" = "true" ]; then
+            gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" --comment "It blinked."
+          else
+            gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" --comment "Knock received."
+          fi

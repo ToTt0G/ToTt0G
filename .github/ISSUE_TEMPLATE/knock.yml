@@ -1,0 +1,25 @@
+name: Knock
+description: Open this issue and an LED turns on in my basement.
+title: "Knock knock"
+labels: ["knock"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submitting this issue turns on an LED on the server rack in my basement. That is all it does.
+
+        Both fields are optional. The issue is public, so only write what you are happy for anyone to read.
+  - type: input
+    id: who
+    attributes:
+      label: Who's there?
+      description: A name, a handle, or nothing at all.
+    validations:
+      required: false
+  - type: textarea
+    id: message
+    attributes:
+      label: Anything to say?
+      description: If you want an answer, email is faster. The address is in the profile README.
+    validations:
+      required: false

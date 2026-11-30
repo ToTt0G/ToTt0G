@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-labelledby="t">
+  <title id="t">Luka Koehler — Gothenburg, Sweden — Cyber, SWE, Hardware</title>
+  <style>
+    text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+    .name { font-weight: 650; fill: #f0f6fc; letter-spacing: -1px; }
+    .place { fill: #8b949e; }
+    .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 11px; fill: #8b949e; letter-spacing: 0.4px; }
+    .mono-hi { fill: #f0f6fc; }
+    .silk { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 9.5px; fill: #6e7681; letter-spacing: 0.5px; }
+    .rule { stroke: #30363d; stroke-width: 1; }
+    .trace { fill: none; stroke: #30363d; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .trace-soft { fill: none; stroke: #30363d; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; }
+    .trace-hi { fill: none; stroke: #8b949e; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0.78; }
+    .pulse { fill: none; stroke: #e5534b; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26 320; stroke-dashoffset: 26; animation: travel 4.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .pulse2 { fill: none; stroke: #388bfd; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 18 260; stroke-dashoffset: 18; animation: travel2 4.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .via-ring { fill: none; stroke: #8b949e; stroke-width: 1.2; opacity: 0.85; }
+    .via-hole { fill: #f0f6fc; opacity: 0.55; }
+    .rack-box { fill: rgba(240,246,252,0.05); stroke: #f0f6fc; stroke-width: 1.25; }
+    .rack-div { stroke: #30363d; stroke-width: 1; }
+    .rack-vent { stroke: #8b949e; stroke-width: 1.1; opacity: 0.65; }
+    .led-ok { fill: #3fb950; }
+    .led-tx { fill: #e5534b; animation: ping 4.6s ease-in-out infinite; }
+    .led-amb { fill: #e3b341; animation: blink 5.4s ease-in-out infinite; }
+    @keyframes travel {
+      0% { stroke-dashoffset: 30; opacity: 0; }
+      8% { opacity: 1; }
+      66% { stroke-dashoffset: -310; opacity: 1; }
+      74%, 100% { stroke-dashoffset: -310; opacity: 0; }
+    }
+    @keyframes travel2 {
+      0%, 22% { stroke-dashoffset: 22; opacity: 0; }
+      30% { opacity: 0.95; }
+      82% { stroke-dashoffset: -235; opacity: 0.95; }
+      90%, 100% { stroke-dashoffset: -235; opacity: 0; }
+    }
+    @keyframes ping {
+      0%, 58%, 84%, 100% { opacity: 0.22; }
+      68%, 74% { opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 78%, 100% { opacity: 0.9; }
+      86% { opacity: 0.2; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pulse, .pulse2, .led-tx, .led-amb { animation: none; } .pulse, .pulse2 { opacity: 0; } }
+    .narrow { display: none; }
+    @media (max-width: 560px) { .wide { display: none; } .narrow { display: inline; } }
+  </style>
+
+  <line class="rule" x1="0" y1="147.5" x2="880" y2="147.5"/>
+
+  <g class="wide">
+    <text class="name" x="0" y="58" font-size="45">Luka Koehler</text>
+    <text class="place" x="1" y="88" font-size="16">Gothenburg, Sweden · @ToTt0G</text>
+    <text class="mono" x="1" y="122"><tspan class="mono-hi">CYBER</tspan>  ·  SWE  ·  HARDWARE</text>
+  </g>
+
+  <g class="narrow">
+    <text class="name" x="0" y="64" font-size="58">Luka Koehler</text>
+    <text class="place" x="1" y="108" font-size="26">Gothenburg, Sweden · @ToTt0G</text>
+  </g>
+
+  <g>
+    <path class="trace-hi" d="M426 112 L526 112 L558 80 L718 80"/><path class="trace" d="M446 122 L534 122 L566 90 L718 90"/><path class="trace" d="M466 132 L542 132 L574 100 L718 100"/><path class="trace-soft" d="M512 42 L582 42 L608 68 L718 68"/><path class="trace-soft" d="M532 32 L590 32 L616 58 L718 58"/>
+    <path class="pulse" d="M426 112 L526 112 L558 80 L718 80"/>
+    <path class="pulse2" d="M512 42 L582 42 L608 68 L718 68"/>
+    <circle class="via-ring" cx="426" cy="112" r="3.4"/><circle class="via-hole" cx="426" cy="112" r="1.4"/><circle class="via-ring" cx="446" cy="122" r="3.4"/><circle class="via-hole" cx="446" cy="122" r="1.4"/><circle class="via-ring" cx="466" cy="132" r="3.4"/><circle class="via-hole" cx="466" cy="132" r="1.4"/><circle class="via-ring" cx="512" cy="42" r="3.4"/><circle class="via-hole" cx="512" cy="42" r="1.4"/><circle class="via-ring" cx="532" cy="32" r="3.4"/><circle class="via-hole" cx="532" cy="32" r="1.4"/><circle class="via-ring" cx="558" cy="80" r="3.4"/><circle class="via-hole" cx="558" cy="80" r="1.4"/><circle class="via-ring" cx="608" cy="68" r="3.4"/><circle class="via-hole" cx="608" cy="68" r="1.4"/><circle class="via-ring" cx="668" cy="80" r="3.4"/><circle class="via-hole" cx="668" cy="80" r="1.4"/><circle class="via-ring" cx="668" cy="100" r="3.4"/><circle class="via-hole" cx="668" cy="100" r="1.4"/>
+  </g>
+
+  <g transform="translate(722, 38)">
+    <rect class="rack-box" x="0" y="0" width="154" height="72" rx="4"/>
+    <line class="rack-div" x1="0" y1="36" x2="154" y2="36"/>
+    <circle class="via-ring" cx="8" cy="18" r="2.2"/>
+    <circle class="via-ring" cx="8" cy="54" r="2.2"/>
+    <circle class="via-ring" cx="146" cy="18" r="2.2"/>
+    <circle class="via-ring" cx="146" cy="54" r="2.2"/>
+    <g transform="translate(20, 11)">
+      <line class="rack-vent" x1="0" y1="0" x2="0" y2="14"/>
+      <line class="rack-vent" x1="5" y1="0" x2="5" y2="14"/>
+      <line class="rack-vent" x1="10" y1="0" x2="10" y2="14"/>
+      <line class="rack-vent" x1="15" y1="0" x2="15" y2="14"/>
+      <line class="rack-vent" x1="20" y1="0" x2="20" y2="14"/>
+      <line class="rack-vent" x1="25" y1="0" x2="25" y2="14"/>
+      <text class="silk" x="36" y="10.5">EZRYDER.US</text>
+      <circle class="led-ok" cx="104" cy="7" r="2.6"/>
+      <circle class="led-tx" cx="114" cy="7" r="2.6"/>
+    </g>
+    <g transform="translate(20, 47)">
+      <line class="rack-vent" x1="0" y1="0" x2="0" y2="14"/>
+      <line class="rack-vent" x1="5" y1="0" x2="5" y2="14"/>
+      <line class="rack-vent" x1="10" y1="0" x2="10" y2="14"/>
+      <line class="rack-vent" x1="15" y1="0" x2="15" y2="14"/>
+      <line class="rack-vent" x1="20" y1="0" x2="20" y2="14"/>
+      <line class="rack-vent" x1="25" y1="0" x2="25" y2="14"/>
+      <text class="silk" x="36" y="10.5">BASEMENT_01</text>
+      <circle class="led-amb" cx="114" cy="7" r="2.8"/>
+    </g>
+  </g>
+</svg>
