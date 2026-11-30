@@ -6,7 +6,7 @@
 
 I'm a full-time cyber soldier in the Swedish Armed Forces and a part-time software engineer at [OGR](https://ogr.nu). There I build [Monokeros](https://monokeros.nu), hiring software made to comply with the EU AI Act: the audit log is immutable, and a human is part of every decision.
 
-I'm self-taught, from PCBs to bare-metal servers. The moped below is one end of that range. It's a hardtail mountain bike frame with an oversized Turnigy drone motor, a custom 3D-printed HTD5M belt drivetrain, a VESC enclosure on the seat tube, my own PCBs, and six 2S LiPo packs in the frame triangle. It runs on 64 V and passes 80 km/h, and it was built on a tight budget.
+I'm self-taught, from PCBs to bare-metal servers. The moped below is one end of that range. It's a hardtail mountain bike frame with an oversized Turnigy drone motor, a custom 3D-printed HTD5M belt drivetrain, a VESC enclosure on the seat tube, my own PCBs. It runs on 64 V and passes 80 km/h, and it was built on a tight budget.
 
 ```stl
 solid Luka_hardtail
