@@ -32415,6 +32415,7 @@ The other end of that range:
 
 - **[Klassens](https://klassens.ezryder.us).** A voting app for Swedish graduating classes, built on `Next.js`, `Convex` and `PostgreSQL`. It went viral across Sweden and had more than 14,000 users in one day.
 - **[ezryder.us](https://ezryder.us).** The server rack in my basement that carried that day. Self-hosted with Dokploy, CI/CD, and a preview environment for every pull request.
+- **[open-web-controller](https://github.com/ToTt0G/open-web-controller).** Turns up to eight phones into virtual PC gamepads over Wi-Fi, built in `Python` (`ViGEm` and `uinput`). Scan a QR code and play: installable PWA, zero certificates, gyro aim and rumble.
 - **[winforms-designer-vscode](https://github.com/ToTt0G/winforms-designer-vscode).** A visual Windows Forms designer inside VS Code, written in `TypeScript`.
 - **[nandwright](https://github.com/ToTt0G/nandwright).** A full Nand2Tetris IDE and HDL hardware simulator in `Rust`, with no Java anywhere.
 - **[nod-stop-alarm](https://github.com/ToTt0G/nod-stop-alarm).** An open-source GPS transit alarm for Android, written in `Kotlin`. No account, no tracking, no battery use while idle.
